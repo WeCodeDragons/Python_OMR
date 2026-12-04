@@ -1,0 +1,102 @@
+{
+  "template_name": "GUI template",
+  "canvas": [
+    1000,
+    2400
+  ],
+  "source_image": "14277/566824.jpg",
+  "created": "2026-11-28 23:20:16",
+  "multiple_bubbles_allowed": true,
+  "barcode_roi": [
+    492,
+    1480,
+    838,
+    2096
+  ],
+  "fields": [
+    {
+      "name": "Subject Code",
+      "kind": "grid",
+      "omr_roi": [
+        514,
+        302,
+        835,
+        809
+      ],
+      "hw_roi": null,
+      "cols": 6,
+      "rows": 10,
+      "valid_digits": "all"
+    },
+    {
+      "name": "Answer Book Code",
+      "kind": "grid",
+      "omr_roi": [
+        155,
+        298,
+        485,
+        816
+      ],
+      "hw_roi": null,
+      "cols": 6,
+      "rows": 10,
+      "valid_digits": "all"
+    },
+    {
+      "name": "Examiner Marks",
+      "kind": "grid",
+      "omr_roi": [
+        264,
+        949,
+        419,
+        1445
+      ],
+      "hw_roi": null,
+      "cols": 3,
+      "rows": 10,
+      "valid_digits": "all"
+    },
+    {
+      "name": "Assistant Marks",
+      "kind": "grid",
+      "omr_roi": [
+        624,
+        945,
+        781,
+        1445
+      ],
+      "hw_roi": null,
+      "cols": 3,
+      "rows": 10,
+      "valid_digits": "all"
+    },
+    {
+      "name": "Examiner ID",
+      "kind": "grid",
+      "omr_roi": [
+        152,
+        1580,
+        435,
+        2084
+      ],
+      "hw_roi": null,
+      "cols": 5,
+      "rows": 10,
+      "valid_digits": "all"
+    },
+    {
+      "name": "Serial No. (Top Left Printed)",
+      "kind": "printed",
+      "omr_roi": null,
+      "hw_roi": [
+        3,
+        19,
+        231,
+        147
+      ],
+      "cols": 0,
+      "rows": 10,
+      "valid_digits": "all"
+    }
+  ]
+}

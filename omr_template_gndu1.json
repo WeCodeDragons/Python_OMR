@@ -1,0 +1,139 @@
+{
+  "template_name": "GUI template",
+  "canvas": [
+    1120,
+    1600
+  ],
+  "source_image": "omr1.jpeg",
+  "created": "2026-12-02 22:21:54",
+  "multiple_bubbles_allowed": true,
+  "barcode_roi": null,
+  "fields": [
+    {
+      "name": "rollno",
+      "kind": "grid",
+      "omr_roi": [
+        335,
+        211,
+        458,
+        413
+      ],
+      "hw_roi": null,
+      "cols": 5,
+      "rows": 10,
+      "valid_digits": "1,2,3,4,5"
+    },
+    {
+      "name": "paper_code",
+      "kind": "grid",
+      "omr_roi": [
+        526,
+        445,
+        673,
+        474
+      ],
+      "hw_roi": null,
+      "cols": 1,
+      "rows": 5,
+      "valid_digits": "1,2,3,4,5"
+    },
+    {
+      "name": "MCQ Answers1-25",
+      "kind": "grid",
+      "omr_roi": [
+        149,
+        510,
+        238,
+        1283
+      ],
+      "hw_roi": null,
+      "cols": 25,
+      "rows": 4,
+      "valid_digits": "A,B,C,D"
+    },
+    {
+      "name": "MCQ Answers26-50",
+      "kind": "grid",
+      "omr_roi": [
+        303,
+        503,
+        392,
+        1280
+      ],
+      "hw_roi": null,
+      "cols": 25,
+      "rows": 4,
+      "valid_digits": "A,B,C,D"
+    },
+    {
+      "name": "MCQ Answers51-75",
+      "kind": "grid",
+      "omr_roi": [
+        455,
+        507,
+        546,
+        1278
+      ],
+      "hw_roi": null,
+      "cols": 25,
+      "rows": 4,
+      "valid_digits": "A,B,C,D"
+    },
+    {
+      "name": "MCQ Answers76-100",
+      "kind": "grid",
+      "omr_roi": [
+        611,
+        507,
+        699,
+        1278
+      ],
+      "hw_roi": null,
+      "cols": 25,
+      "rows": 4,
+      "valid_digits": "A,B,C,D"
+    },
+    {
+      "name": "MCQ Answers101-125",
+      "kind": "grid",
+      "omr_roi": [
+        765,
+        508,
+        856,
+        1282
+      ],
+      "hw_roi": null,
+      "cols": 25,
+      "rows": 4,
+      "valid_digits": "A,B,C,D"
+    },
+    {
+      "name": "MCQ Answers126-150",
+      "kind": "grid",
+      "omr_roi": [
+        919,
+        505,
+        1012,
+        1282
+      ],
+      "hw_roi": null,
+      "cols": 25,
+      "rows": 4,
+      "valid_digits": "A,B,C,D"
+    },
+    {
+      "name": "Serial No. (Top Left Printed)",
+      "kind": "printed",
+      "omr_roi": null,
+      "hw_roi": [
+        796,
+        346,
+        1011,
+        415
+      ],
+      "cols": 0,
+      "rows": 10,
+      "valid_digits": "all"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "template_name": "OMR sheet layout",
+  "canvas": [
+    800,
+    1800
+  ],
+  "source_image": "14277/566821.jpg",
+  "created": "2026-11-27 00:11:29",
+  "multiple_bubbles_allowed": true,
+  "barcode_roi": [
+    395,
+    1175,
+    650,
+    1495
+  ],
+  "fields": [
+    {
+      "name": "Serial No. (Top Left Printed)",
+      "kind": "printed",
+      "omr_roi": null,
+      "hw_roi": [
+        4,
+        52,
+        160,
+        115
+      ],
+      "cols": 0,
+      "rows": 10,
+      "valid_digits": null
+    },
+    {
+      "name": "Answer Book Code No.",
+      "kind": "grid",
+      "omr_roi": [
+        132,
+        232,
+        388,
+        624
+      ],
+      "hw_roi": null,
+      "cols": 6,
+      "rows": 10,
+      "valid_digits": null
+    },
+    {
+      "name": "Subject Code",
+      "kind": "grid",
+      "omr_roi": [
+        426,
+        232,
+        672,
+        624
+      ],
+      "hw_roi": null,
+      "cols": 6,
+      "rows": 10,
+      "valid_digits": null
+    },
+    {
+      "name": "Total Marks (Examiner)",
+      "kind": "grid",
+      "omr_roi": [
+        212,
+        704,
+        351,
+        1089
+      ],
+      "hw_roi": null,
+      "cols": 3,
+      "rows": 10,
+      "valid_digits": [
+        "[0, 1]",
+        "[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]",
+        "[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]"
+      ]
+    },
+    {
+      "name": "Total Marks (Checking Asst.)",
+      "kind": "grid",
+      "omr_roi": [
+        500,
+        704,
+        625,
+        1089
+      ],
+      "hw_roi": null,
+      "cols": 3,
+      "rows": 10,
+      "valid_digits": [
+        "[0, 1]",
+        "[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]",
+        "[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]"
+      ]
+    },
+    {
+      "name": "Examiner ID",
+      "kind": "grid",
+      "omr_roi": [
+        131,
+        1180,
+        359,
+        1570
+      ],
+      "hw_roi": null,
+      "cols": 5,
+      "rows": 10,
+      "valid_digits": null
+    }
+  ]
+}

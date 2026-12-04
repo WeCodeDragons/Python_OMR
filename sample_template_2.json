@@ -1,0 +1,222 @@
+{
+  "template_name": "GNDU_Part_C_Merged",
+  "version": 1,
+  "page_size": {
+    "width": 774,
+    "height": 1988
+  },
+  "fiducials": {
+    "expected_count": 6,
+    "min_area": 400,
+    "max_area": 20000,
+    "anchors": [
+      {
+        "name": "top_left",
+        "x": 95,
+        "y": 286
+      },
+      {
+        "name": "top_right",
+        "x": 659,
+        "y": 286
+      },
+      {
+        "name": "mid_left",
+        "x": 95,
+        "y": 738
+      },
+      {
+        "name": "mid_right",
+        "x": 659,
+        "y": 738
+      },
+      {
+        "name": "bottom_left",
+        "x": 95,
+        "y": 1759
+      },
+      {
+        "name": "bottom_right",
+        "x": 659,
+        "y": 1759
+      }
+    ]
+  },
+  "barcode": {
+    "x": 383,
+    "y": 1243,
+    "w": 257,
+    "h": 496,
+    "type": "any"
+  },
+  "ocr_regions": [
+    {
+      "name": "Serial",
+      "x": 2,
+      "y": 8,
+      "w": 174,
+      "h": 144,
+      "psm": 7,
+      "whitelist": "0123456789"
+    }
+  ],
+  "bubble_grid": {
+    "rows": 10,
+    "cols": 3,
+    "start_x": 104,
+    "start_y": 1339,
+    "row_pitch": 40,
+    "col_pitch": 75,
+    "bubble_w": 41,
+    "bubble_h": 22,
+    "question_start": 1,
+    "question_prefix": "Q",
+    "option_labels": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "bubble_grids": [
+    {
+      "grid_name": "Answer_Book_Code_OMR",
+      "read_direction": "vertical_columns",
+      "rows": 10,
+      "cols": 6,
+      "start_x": 125,
+      "start_y": 328,
+      "row_pitch": 41,
+      "col_pitch": 40,
+      "bubble_w": 20,
+      "bubble_h": 22,
+      "question_start": 1,
+      "question_prefix": "AnswerBook_D",
+      "option_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "grid_name": "Subject_Code_OMR",
+      "read_direction": "vertical_columns",
+      "rows": 10,
+      "cols": 6,
+      "start_x": 409,
+      "start_y": 328,
+      "row_pitch": 41,
+      "col_pitch": 40,
+      "bubble_w": 20,
+      "bubble_h": 22,
+      "question_start": 1,
+      "question_prefix": "SubjectCode_D",
+      "option_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "grid_name": "Total_Marks_Examiner_OMR",
+      "read_direction": "vertical_columns",
+      "rows": 10,
+      "cols": 3,
+      "start_x": 206,
+      "start_y": 858,
+      "row_pitch": 41,
+      "col_pitch": 40,
+      "bubble_w": 20,
+      "bubble_h": 22,
+      "question_start": 1,
+      "question_prefix": "ExaminerMarks_D",
+      "option_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "grid_name": "Total_Marks_Checking_Asst_OMR",
+      "read_direction": "vertical_columns",
+      "rows": 10,
+      "cols": 3,
+      "start_x": 484,
+      "start_y": 858,
+      "row_pitch": 41,
+      "col_pitch": 40,
+      "bubble_w": 20,
+      "bubble_h": 22,
+      "question_start": 1,
+      "question_prefix": "AsstMarks_D",
+      "option_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "grid_name": "Examiner_ID_OMR",
+      "read_direction": "vertical_columns",
+      "rows": 10,
+      "cols": 5,
+      "start_x": 123,
+      "start_y": 1383,
+      "row_pitch": 37,
+      "col_pitch": 40,
+      "bubble_w": 20,
+      "bubble_h": 22,
+      "question_start": 1,
+      "question_prefix": "ExaminerID_D",
+      "option_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    }
+  ],
+  "validation_rules": [
+    {
+      "rule": "marks_match",
+      "fields": [
+        "Total_Marks_Examiner_OMR",
+        "Total_Marks_Checking_Asst_OMR"
+      ]
+    }
+  ],
+  "answer_key": {}
+}

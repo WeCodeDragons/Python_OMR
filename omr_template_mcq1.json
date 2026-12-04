@@ -1,0 +1,116 @@
+{
+  "template_name": "GUI template",
+  "canvas": [
+    2550,
+    3300
+  ],
+  "source_image": "ans/Code_Generated_Image.png",
+  "created": "2026-12-01 22:54:15",
+  "multiple_bubbles_allowed": false,
+  "barcode_roi": [
+    135,
+    71,
+    542,
+    477
+  ],
+  "fields": [
+    {
+      "name": "Roll Number",
+      "kind": "grid",
+      "omr_roi": [
+        1402,
+        683,
+        1973,
+        1167
+      ],
+      "hw_roi": null,
+      "cols": 8,
+      "rows": 10,
+      "valid_digits": "all"
+    },
+    {
+      "name": "Question Booklet No.",
+      "kind": "grid",
+      "omr_roi": [
+        2047,
+        683,
+        2392,
+        1167
+      ],
+      "hw_roi": null,
+      "cols": 5,
+      "rows": 10,
+      "valid_digits": "all"
+    },
+    {
+      "name": "MCQ Answers 1-30",
+      "kind": "grid",
+      "omr_roi": [
+        232,
+        1705,
+        551,
+        2939
+      ],
+      "hw_roi": null,
+      "cols": 30,
+      "rows": 4,
+      "valid_digits": "all"
+    },
+    {
+      "name": "MCQ Answers 31-60",
+      "kind": "grid",
+      "omr_roi": [
+        696,
+        1705,
+        1015,
+        2939
+      ],
+      "hw_roi": null,
+      "cols": 30,
+      "rows": 4,
+      "valid_digits": "all"
+    },
+    {
+      "name": "MCQ Answers 61-90",
+      "kind": "grid",
+      "omr_roi": [
+        1154,
+        1705,
+        1476,
+        2939
+      ],
+      "hw_roi": null,
+      "cols": 30,
+      "rows": 4,
+      "valid_digits": "all"
+    },
+    {
+      "name": "MCQ Answers 91-120",
+      "kind": "grid",
+      "omr_roi": [
+        1615,
+        1705,
+        1937,
+        2939
+      ],
+      "hw_roi": null,
+      "cols": 30,
+      "rows": 4,
+      "valid_digits": "all"
+    },
+    {
+      "name": "MCQ Answers 121-150",
+      "kind": "grid",
+      "omr_roi": [
+        2070,
+        1705,
+        2392,
+        2939
+      ],
+      "hw_roi": null,
+      "cols": 30,
+      "rows": 4,
+      "valid_digits": "all"
+    }
+  ]
+}
