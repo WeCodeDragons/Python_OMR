@@ -2,6 +2,16 @@
 
 A desktop optical mark recognition application built with Python for scanning, reading, and validating filled OMR sheets. It combines OpenCV image processing, OCR support, CustomTkinter, and configurable JSON templates to provide an efficient graphical workflow for batch sheet processing.
 
+## Screenshots
+
+### Main window
+
+![OMR Sheet Reader main window](main.png)
+
+### Template designer
+
+![OMR Sheet Reader template designer](temp.png)
+
 ## Features
 
 - Scan one image or process an entire folder of OMR sheets
