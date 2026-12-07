@@ -1,6 +1,29 @@
+# OMR Sheet Reader - Python dependencies
+# ======================================
+#
+# Install everything with:
+#     py -3 -m pip install -r requirements.txt
+#
+# Core packages (required by the GUI and scanner):
+#     opencv-python, numpy, Pillow, customtkinter
+#
+# Optional packages:
+#     pyzbar  - extra barcode formats. On Windows it also needs the zbar
+#               shared library (libzbar-64.dll). The app still runs without
+#               it using OpenCV's detector and the built-in Code 128 decoder.
+#     easyocr - OCR for printed/handwritten text. Large download (installs
+#               torch). Choose "OCR = none" in the app to skip it.
+#
+# Quick check after installing:
+#     py -3 -c "import cv2, numpy, PIL, customtkinter; print('core OK')"
+
+# ---------------------------------------------------------------- core
 opencv-python>=4.8.0
 numpy>=1.24.0
 Pillow>=10.0.0
 customtkinter>=5.2.0
+
+# ------------------------------------------------------------ optional
 pyzbar>=0.1.9
-easyocr>=1.7.0
+
+# easyocr>=1.7.0
